@@ -1,0 +1,6 @@
+aiohttp>=3.10.0
+tqdm>=4.66.0
+qdrant-client>=1.10.0
+fastembed>=0.3.0
+langchain-huggingface>=0.0.3
+underthesea>=6.8.0
